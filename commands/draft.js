@@ -113,7 +113,7 @@ let draft_cell = 'A1';
 
 async function getNextOpenPick(league) {
   let sheetName = draftData[league]["sheetName"] + "!";
-  let range = "A1:B216";
+  let range = "A1:B1000";
   let result;
   let auth = await googleAuth.authorize();
 
@@ -144,7 +144,7 @@ async function getNextOpenPick(league) {
 async function getFullDraft(league) {
 	// let sheetName = "DRAFT!";
 	let sheetName = draftData[league]["sheetName"] + "!";
-  let range = "A1:B216"
+  let range = "A1:B1000"
   let result;
   let auth = await googleAuth.authorize();
     
