@@ -128,7 +128,7 @@ module.exports = {
 			"team_color": "",
 			"logo": ""
 		},
-		"CD {
+		"CD": {
 			"code": "CD",
 			"id": "1162243298711318639",
 			"username": "john.madden.",
