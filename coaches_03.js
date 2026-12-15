@@ -191,6 +191,6 @@ module.exports = {
 		  "team_name": "Hartford Whalers",
 		  "team_color": "",
 		  "logo": ""
-	   },
+	   }
 	}
 	};
