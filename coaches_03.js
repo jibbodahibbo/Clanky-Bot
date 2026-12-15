@@ -1,26 +1,26 @@
 module.exports = {
 	"data": {
-		"AP": {
-			"code": "AP",
-			"id": "268060176320299019",
-			"username": "AnjouPays",
-			"team_name": "The I.J.L.S.A.",
+		"AX": {
+		 	 "code": "AX",
+		 	 "id": "1214777221189996544",
+		 	 "username": "alex",
+		 	 "team_name": "Kansas City Monarchs",
+		 	 "team_color": "",
+		 	 "logo": ""
+	  	 },
+	   "B3": {
+			"code": "B3",
+			"id": "542735230109220875",
+			"username": "benbathbeyond",
+			"team_name": "Micos do Jardim",
 			"team_color": "",
 			"logo": ""
 		},
-	   "EF": {
-		  "code": "EF",
-		  "id": "239071491281387521",
-		  "username": "ExtraFun",
-		  "team_name": "Batter Boys",
-		  "team_color": "",
-		  "logo": ""
-	   },
-	   "FJ": {
-		  "code": "FJ",
-		  "id": "151494033896767488",
-		  "username": "flyingj138",
-		  "team_name": "Flying Jays",
+	   "Y8": {
+		  "code": "Y8",
+		  "id": "1575471269523234856",
+		  "username": "achmedkhansbiggestfan",
+		  "team_name": "Team Name TBD",
 		  "team_color": "",
 		  "logo": ""
 	   },
@@ -28,26 +28,10 @@ module.exports = {
 			"code": "C8",
 			"id": "355931440061612035",
 			"username": "crazyei8hts",
-			"team_name": "Green Giants",
+			"team_name": "Oppo Tacos",
 			"team_color": "",
 			"logo": ""
 		},
-	   "SA": {
-		  "code": "SA",
-		  "id": "350069739974033428",
-		  "username": "devanwolf",
-		  "team_name": "Tearful Lizards",
-		  "team_color": "",
-		  "logo": ""
-	   },
-	   "PS": {
-		  "code": "PS",
-		  "id": "463930040036491264",
-		  "username": "psanchez55",
-		  "team_name": "Houston Astros",
-		  "team_color": "",
-		  "logo": ""
-	   },
 	   "CK": {
 		  "code": "CK",
 		  "id": "736617636829331550",
@@ -56,14 +40,6 @@ module.exports = {
 		  "team_color": "",
 		  "logo": ""
 	   },
-		"DK": {
-			"code": "DK",
-			"id": "896802616439341137",
-			"username": "disky",
-			"team_name": "Daytona Intimidators",
-			"team_color": "",
-			"logo": ""
-		},
 	   "MS": {
 		  "code": "MS",
 		  "id": "1262653930429747254",
@@ -72,27 +48,19 @@ module.exports = {
 		  "team_color": "",
 		  "logo": ""
 	   },
-	   "VS": {
-		  "code": "VS",
-		  "id": "135436127862652928",
-		  "username": "Vissery",
-		  "team_name": "Benched Warmers",
-		  "team_color": "",
-		  "logo": ""
-	   },
-	   "N8": {
-		  "code": "N8",
-		  "id": "87804201056337920",
-		  "username": "Natetastic28",
-		  "team_name": "Harlem Shaking Grimaces",
-		  "team_color": "",
-		  "logo": ""
-	   },
-		"HM": {
-			"code": "HM",
-			"id": "715672611643850773",
-			"username": "Honorable Mention",
-			"team_name": "Riverdale Bullpups",
+	   "HZ": {
+			"code": "HZ",
+			"id": "297541358502150144",
+			"username": "Heinz",
+			"team_name": "Jersey Shore Blueclaws",
+			"team_color": "",
+			"logo": ""
+		},
+		"08": {
+			"code": "08",
+			"id": "1400244406111703091",
+			"username": "Gmom08",
+			"team_name": "Team Name TBD",
 			"team_color": "",
 			"logo": ""
 		},
@@ -100,15 +68,15 @@ module.exports = {
 		  "code": "IS",
 		  "id": "343519555987046400",
 		  "username": "iamslm22",
-		  "team_name": "Humongous Melonheads",
+		  "team_name": "Bandit Heelers,
 		  "team_color": "",
 		  "logo": ""
 	   },
-		"JB": {
-			"code": "JB",
-			"id": "766703003205238794",
-			"username": "jermbret",
-			"team_name": "Miami Mimes",
+		"CD": {
+			"code": "CD",
+			"id": "1162243298711318639",
+			"username": "john.madden.",
+			"team_name": "Intergalactic Stunt Chuzzles",
 			"team_color": "",
 			"logo": ""
 		},
@@ -116,7 +84,7 @@ module.exports = {
 		  "code": "DA",
 		  "id": "525722122027401226",
 		  "username": "DEPaf679",
-		  "team_name": "Little Wombats",
+		  "team_name": "Stormin' Normans",
 		  "team_color": "",
 		  "logo": ""
 	   },
@@ -124,15 +92,15 @@ module.exports = {
 		  "code": "BO",
 		  "id": "894684630970671125",
 		  "username": "bobbyJONES2370",
-		  "team_name": "Norristown Chucks",
+		  "team_name": "Texas Doomsday",
 		  "team_color": "",
 		  "logo": ""
 	   },
-		"M@": {
-			"code": "M@",
-			"id": "690369864618999849",
-			"username": "mattitude",
-			"team_name": "Mattitude's Special Team",
+		"JY": {
+			"code": "JY",
+			"id": "307010267001257996",
+			"username": "jyknight",
+			"team_name": "Humongous Melonheads",
 			"team_color": "",
 			"logo": ""
 		},
@@ -140,55 +108,55 @@ module.exports = {
 		  "code": "SW",
 		  "id": "617490550832103434",
 		  "username": "sternwizardd",
-		  "team_name": "Dimmsdale Bankees",
+		  "team_name": "Philadelphia Soul",
 		  "team_color": "",
 		  "logo": ""
 	   },
-	   "WS": {
-		  "code": "WS",
-		  "id": "854145470737416214",
-		  "username": "whiffspree01",
-		  "team_name": "Neon Knights",
+	   "LW": {
+			"code": "LW",
+			"id": "803449974800384040",
+			"username": "lillwaws26",
+			"team_name": "Catan Settlers",
+			"team_color": "",
+			"logo": ""
+		},
+	   "LS": {
+		  "code": "LS",
+		  "id": "491378076748349452",
+		  "username": "Lukeseth1",
+		  "team_name": "Rome Emperors",
 		  "team_color": "",
 		  "logo": ""
 	   },
-	   "MT": {
-		  "code": "MT",
-		  "id": "335400047070019585",
-		  "username": "MelloMathTeacher",
-		  "team_name": "Maryland Mathematicians",
-		  "team_color": "",
-		  "logo": ""
-	   },
-		"MK": {
-			"code": "MK",
-			"id": "109102728336142336",
-			"username": "MikeMadness",
-			"team_name": "New York Mets",
+		"ST": {
+			"code": "ST",
+			"id": "238503305326624769",
+			"username": "Steamroll",
+			"team_name": "Mortal Wombats",
 			"team_color": "",
 			"logo": ""
 		},
-		"PZ": {
-			"code": "PZ",
-			"id": "394922258533187584",
-			"username": "personizzle",
-			"team_name": "Right Angles",
+		"GB": {
+			"code": "GB",
+			"id": "288809869522501643",
+			"username": "George Bonouki",
+			"team_name": "Cookie Monsters",
 			"team_color": "",
 			"logo": ""
 		},
-		"R6": {
-			"code": "R6",
-			"id": "201746529944338432",
-			"username": "ROUTE66",
-			"team_name": "Little Pigskins",
+		"MU": {
+			"code": "MU",
+			"id": "1291844783240773725",
+			"username": "mulltrik",
+			"team_name": "Grand Dads",
 			"team_color": "",
 			"logo": ""
 		},
-		"RR": {
-			"code": "RR",
-			"id": "751522480367075360",
-			"username": "russell_the_regarded",
-			"team_name": "Party Poopers",
+		"NV": {
+			"code": "NV",
+			"id": "812641726014685204",
+			"username": "navycap115",
+			"team_name": "Rabbity Things",
 			"team_color": "",
 			"logo": ""
 		},
@@ -196,15 +164,15 @@ module.exports = {
 			"code": "MM",
 			"id": "698632902778552380",
 			"username": "shrewsbury91",
-			"team_name": "Las Vegas Gamblers",
+			"team_name": "Cleveland Gooches",
 			"team_color": "",
 			"logo": ""
 		},
-		"TC": {
-			"code": "TC",
-			"id": "316630794493755402",
-			"username": "tculler",
-			"team_name": "Blueberry Buddies",
+		"P9": {
+			"code": "P9",
+			"id": "661779275330093127",
+			"username": "pete7863",
+			"team_name": "Minnesota Lumberlobos",
 			"team_color": "",
 			"logo": ""
 		},
@@ -212,15 +180,15 @@ module.exports = {
 			"code": "W1",
 			"id": "1079237614298726620",
 			"username": "Willthegod1",
-			"team_name": "Steele Stadium Swimmers",
+			"team_name": "Frickbear Funtimes",
 			"team_color": "",
 			"logo": ""
 		},
-	   "JJ": {
-		  "code": "JJ",
-		  "id": "571222309956747274",
-		  "username": "juicyjews",
-		  "team_name": "Cleveland Indians",
+	   "YM": {
+		  "code": "YM",
+		  "id": "611297159341408256",
+		  "username": "yume",
+		  "team_name": "Hartford Whalers",
 		  "team_color": "",
 		  "logo": ""
 	   },
