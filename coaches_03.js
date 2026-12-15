@@ -68,7 +68,7 @@ module.exports = {
 		  "code": "IS",
 		  "id": "343519555987046400",
 		  "username": "iamslm22",
-		  "team_name": "Bandit Heelers,
+		  "team_name": "Bandit Heelers",
 		  "team_color": "",
 		  "logo": ""
 	   },
