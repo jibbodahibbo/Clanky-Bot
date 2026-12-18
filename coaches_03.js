@@ -16,10 +16,10 @@ module.exports = {
 			"team_color": "",
 			"logo": ""
 		},
-	   "Y8": {
-		  "code": "Y8",
-		  "id": "1575471269523234856",
-		  "username": "achmedkhansbiggestfan",
+	   "FR": {
+		  "code": "FR",
+		  "id": "932366367913541672",
+		  "username": "francis forever",
 		  "team_name": "Team Name TBD",
 		  "team_color": "",
 		  "logo": ""
